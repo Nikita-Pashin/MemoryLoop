@@ -1,0 +1,7 @@
+{
+  "name": "vocabulary-parser",
+  "private": true,
+  "scripts": {
+    "parse": "node index.js \"/Users/nikita.pashin/Library/Mobile Documents/iCloud~md~obsidian/Documents/nikitalife/Направления/English/vocabulary\""
+  }
+}
